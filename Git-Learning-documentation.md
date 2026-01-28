@@ -75,3 +75,49 @@ My Passphrase is: CoderCo
 
 
 
+
+
+
+
+
+## Verifying my login through SSH
+### Commands used: 
+* eval $(ssh-agent -s)
+* ssh-add ~/.ssh/coderco_demo
+* sudo ssh -T git@github.com
+* 
+
+
+
+
+
+
+
+
+
+
+
+<img width="779" height="110" alt="image" src="https://github.com/user-attachments/assets/6a34585a-ac44-44f6-8717-f41aea41d47b" />
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1004" height="80" alt="image" src="https://github.com/user-attachments/assets/dce6a8c6-9f9b-4503-bb41-05850f2f36df" />
+
+
+
+
+
+
+
+
+
+
