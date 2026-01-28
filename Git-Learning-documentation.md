@@ -1,0 +1,77 @@
+Git Learning documentation 
+
+
+I launched WSL;Ubuntu in Visual Studio code and :
+Installed the git package using "sudo apt-get install git"
+Created a directory called git. 
+Then ran the following commands in the screenshot below: 
+
+
+
+
+
+
+
+<img width="874" height="41" alt="image" src="https://github.com/user-attachments/assets/8cc5bfa3-8a31-4e2d-97a2-33413480ef74" />
+
+
+
+
+
+
+
+
+I then ran this command to generate the public and private key:  ssh-keygen -t ed25519 -C "nashussaincoderco@gmail.com" -f ~/.ssh/coderco_demo
+
+
+
+
+
+
+
+<img width="1081" height="212" alt="image" src="https://github.com/user-attachments/assets/d82c063a-2d61-42a3-9ab3-3820084e9706" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1667" height="1024" alt="image" src="https://github.com/user-attachments/assets/3271fbbb-a346-46df-b02f-8a5f3b4d27d5" />
+
+
+
+
+
+
+
+## My Private, Public keys and Passphrase  
+
+Private key: ran command; cat ~/.ssh/coderco_demo.pub
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAACmFlczI1Ni1jdHIAAAAGYmNyeXB0AAAAGAAAABDV+/ZYPC
+jFH/sd0mKPL/2fAAAAGAAAAAEAAAAzAAAAC3NzaC1lZDI1NTE5AAAAID2spULTA1Fb7cs0
++enxmofQtkTemjf3V+OkISODF51RAAAAoGeEqD4aKtxerJ1zjlAcXfx2jayJuCFzIXiNq5
+BNAggJxLNlLAUgewrdCWW8IR4r5sX2IZV+cTaEb3NGMGm29cMVKO61+8zhQv0STWgnKK31
+pB+iyKj1Ov8I9BYp6vm+TSWbI9nCGZGPxPu03Rm5iRoyvucXUGq7JDgef0U73e9rwRXTTC
+493pgvivMsFvWnI8TUTgSnJ9ZTMw9PxdLkgFA=
+-----END OPENSSH PRIVATE KEY-----
+
+
+Public key: ran command; cat ~/.ssh/coderco_demo
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAID2spULTA1Fb7cs0+enxmofQtkTemjf3V+OkISODF51R nashussaincoderco@gmail.com
+
+
+
+My Passphrase is: CoderCo
+
+
+
+
