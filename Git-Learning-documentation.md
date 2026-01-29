@@ -119,5 +119,83 @@ My Passphrase is: CoderCo
 
 
 
+## New Repository 
+
+
+
+
+
+<img width="764" height="577" alt="image" src="https://github.com/user-attachments/assets/9e941da7-24c3-4f65-8fd6-bf63941d6d71" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="752" height="790" alt="image" src="https://github.com/user-attachments/assets/bf65e00e-74bb-4e1a-8d0e-7ad829b637df" />
+
+
+
+
+
+
+
+
+
+
+
+<img width="1167" height="629" alt="image" src="https://github.com/user-attachments/assets/76544b50-5682-4264-8aff-268808176f31" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="762" height="725" alt="image" src="https://github.com/user-attachments/assets/3b79fdc8-b621-4a48-929b-d4dd714e7290" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="567" height="200" alt="image" src="https://github.com/user-attachments/assets/8d4b89bc-13e6-48e5-8f4b-5f130b35a494" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
