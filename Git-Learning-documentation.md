@@ -270,6 +270,24 @@ My Passphrase is: CoderCo
 
 
 
+<img width="642" height="181" alt="image" src="https://github.com/user-attachments/assets/de59533e-85d5-4b90-ace6-c5cc0cc0b243" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
