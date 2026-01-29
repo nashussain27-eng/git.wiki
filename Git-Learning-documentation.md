@@ -197,5 +197,84 @@ My Passphrase is: CoderCo
 
 
 
+## Branching & Merging 
+
+
+
+
+
+
+
+
+
+<img width="895" height="851" alt="image" src="https://github.com/user-attachments/assets/ac44b54f-8922-4c9c-a54c-8b7b6b49605f" />
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="817" height="828" alt="image" src="https://github.com/user-attachments/assets/9d5a965b-bb94-4d10-8b68-4f28d3ecec4e" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1219" height="702" alt="image" src="https://github.com/user-attachments/assets/cd76f9a0-77bd-4fde-8cd5-88793d845160" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1274" height="500" alt="image" src="https://github.com/user-attachments/assets/2c776a53-5269-4062-a505-47cc95fdb6d0" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
