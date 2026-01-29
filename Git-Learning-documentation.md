@@ -283,6 +283,61 @@ My Passphrase is: CoderCo
 
 
 
+## Git Workflow 
+How git works in a real team. Creating a feature branch, a commit, a Push repository, 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="855" height="675" alt="image" src="https://github.com/user-attachments/assets/1ce9c29c-a6d3-4354-b418-8637d6da85f1" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="945" height="521" alt="image" src="https://github.com/user-attachments/assets/cf73e89b-763f-492a-81e3-a3b7866cc271" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
