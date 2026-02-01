@@ -324,6 +324,156 @@ How git works in a real team. Creating a feature branch, a commit, a Push reposi
 
 
 
+## Undoing changes in git 
+
+
+
+
+
+
+
+
+
+<img width="716" height="598" alt="image" src="https://github.com/user-attachments/assets/39b090d2-da92-42a1-93c4-920e3401e315" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="730" height="763" alt="image" src="https://github.com/user-attachments/assets/95d1c20e-0f2e-45be-a328-6186c5248fb7" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="688" height="626" alt="image" src="https://github.com/user-attachments/assets/8192cc20-3f8d-4e7c-a414-6644044adf38" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="720" height="569" alt="image" src="https://github.com/user-attachments/assets/75d57453-7429-4d6a-98cc-ffd093a18a0d" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="730" height="725" alt="image" src="https://github.com/user-attachments/assets/eb81aea6-8168-40a4-a278-e9d26601df48" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="767" height="805" alt="image" src="https://github.com/user-attachments/assets/94e01257-8951-416d-9cd2-d5cb76e49161" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="909" height="831" alt="image" src="https://github.com/user-attachments/assets/f3ede563-2b5e-4b85-8b24-4b7c05122a7d" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="742" height="658" alt="image" src="https://github.com/user-attachments/assets/df125e9d-e81c-4e12-8981-9cf51e65fcbd" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="670" height="348" alt="image" src="https://github.com/user-attachments/assets/8a646bd9-8ebe-4f10-8bc0-a6d60063a7da" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="948" height="743" alt="image" src="https://github.com/user-attachments/assets/663c7767-b67a-46d7-ac38-5e40c7608515" />
+
+
+
 
 
 
