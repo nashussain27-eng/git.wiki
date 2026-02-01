@@ -543,6 +543,184 @@ How git works in a real team. Creating a feature branch, a commit, a Push reposi
 
 
 
+## git rebase and squash 
+
+
+
+
+
+
+
+
+
+<img width="756" height="767" alt="image" src="https://github.com/user-attachments/assets/9adce95a-a44d-4a8a-aca5-82e3d5d97e5c" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="758" height="770" alt="image" src="https://github.com/user-attachments/assets/23056d66-6646-4455-9786-b5cbd114428b" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="796" height="319" alt="image" src="https://github.com/user-attachments/assets/a0dd60c9-d7f1-4900-a3a8-35e7193517e3" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1303" height="914" alt="image" src="https://github.com/user-attachments/assets/ce13cd6b-ae40-483c-9dc4-073e68543cab" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="804" height="517" alt="image" src="https://github.com/user-attachments/assets/58fcb7cc-d252-4241-bf85-0122da8ec0dd" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="800" height="667" alt="image" src="https://github.com/user-attachments/assets/516f7b1e-aa63-4288-a8f5-b22a2753a529" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="883" height="584" alt="image" src="https://github.com/user-attachments/assets/9591d680-98b0-453e-a8dd-9634ed280299" />
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1894" height="866" alt="image" src="https://github.com/user-attachments/assets/26515b1d-855d-4fbe-8324-cdedf9b349d3" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="652" height="545" alt="image" src="https://github.com/user-attachments/assets/f4fa19d9-0f60-4fe8-be3f-69cd51caa024" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1308" height="246" alt="image" src="https://github.com/user-attachments/assets/2650d2d3-528c-4b59-8d35-f453305b070a" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
