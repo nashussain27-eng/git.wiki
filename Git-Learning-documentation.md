@@ -486,6 +486,66 @@ How git works in a real team. Creating a feature branch, a commit, a Push reposi
 
 
 
+## Git stash 
+
+
+
+
+
+
+
+
+
+
+<img width="853" height="620" alt="image" src="https://github.com/user-attachments/assets/0b71c3c7-1626-4721-b8be-a5d3cb39686f" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="672" height="829" alt="image" src="https://github.com/user-attachments/assets/9d1ed906-d93e-40c1-b1cf-174629a6333f" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="763" height="593" alt="image" src="https://github.com/user-attachments/assets/11a74c15-d20a-44d7-a20d-1dfce46ebeb1" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
