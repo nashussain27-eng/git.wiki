@@ -767,6 +767,59 @@ How git works in a real team. Creating a feature branch, a commit, a Push reposi
 
 
 
+## The .gitignore 
+
+
+
+
+
+
+
+
+<img width="744" height="617" alt="image" src="https://github.com/user-attachments/assets/917e24ba-8449-4522-964e-9c534db241b6" />
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="749" height="764" alt="image" src="https://github.com/user-attachments/assets/ac152a93-0b09-4751-8a22-2d9d7a6caf98" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="516" height="143" alt="image" src="https://github.com/user-attachments/assets/a465d65b-6b78-48fe-a14e-5134e47ca822" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
