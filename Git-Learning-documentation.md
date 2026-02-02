@@ -818,6 +818,43 @@ How git works in a real team. Creating a feature branch, a commit, a Push reposi
 
 
 
+## git amend 
+
+
+
+
+
+
+
+
+<img width="759" height="492" alt="image" src="https://github.com/user-attachments/assets/4fe2a0f6-1a5f-46ff-83e9-4680b265c669" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="855" height="814" alt="image" src="https://github.com/user-attachments/assets/818e82e5-0cc7-4566-aa26-0fe4cceeda60" />
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
