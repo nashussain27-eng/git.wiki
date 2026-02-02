@@ -702,6 +702,81 @@ How git works in a real team. Creating a feature branch, a commit, a Push reposi
 
 
 
+## git cherry pick 
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="802" height="762" alt="image" src="https://github.com/user-attachments/assets/cfee12f2-d63e-482e-952b-bf851925b223" />
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="887" height="625" alt="image" src="https://github.com/user-attachments/assets/0b560750-ec8d-4828-befe-05e55fc7fd98" />
+
+
+
+
+
+
+
+
+
+
+
+<img width="864" height="621" alt="image" src="https://github.com/user-attachments/assets/bfc93bf9-8fe9-4e78-ba41-b01fc485a9e9" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="875" height="753" alt="image" src="https://github.com/user-attachments/assets/af02a117-699e-4456-93df-4958023b15e9" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
