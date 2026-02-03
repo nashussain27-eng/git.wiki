@@ -852,6 +852,20 @@ How git works in a real team. Creating a feature branch, a commit, a Push reposi
 
 
 
+## git pre-commit
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="999" height="474" alt="image" src="https://github.com/user-attachments/assets/eb80d92f-db19-405d-9114-8ad76f183eb8" />
 
 
 
@@ -868,8 +882,36 @@ How git works in a real team. Creating a feature branch, a commit, a Push reposi
 
 
 
+<img width="976" height="737" alt="image" src="https://github.com/user-attachments/assets/a16610cb-fe7e-4192-88f0-2090f9eb1bb6" />
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Commands I used to install pre-commit using brew: 
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="718" height="625" alt="image" src="https://github.com/user-attachments/assets/b74f30ce-b4e9-4faf-8199-75bd05eb15c4" />
 
 
 
